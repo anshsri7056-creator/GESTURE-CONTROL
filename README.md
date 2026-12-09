@@ -221,4 +221,4 @@ Use this project during:
 
 # 👨‍💻 Built With AI + Computer Vision
 
-A futuristic interaction system powered by hand tracking and real-time gesture recognition.
+A futuristic interaction system powered by hand tracking and real-time gesture recognition.built By -ASHISH SRIVASTAVA
